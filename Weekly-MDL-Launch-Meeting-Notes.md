@@ -1,0 +1,102 @@
+## April 9, 2015
+- project plan [marccohen]
+  - please help crowdsource
+  - prios, dates, assignees, what’s missing?
+- release target update [addyo]
+- P0 issues review [addyo]
+  - https://github.com/google/material-design-lite/milestones/Release%20RC1
+- naming update [addyo]
+- key prios for next 2 weeks [addyo]
+- docs update [dgash]
+- outreach update [mattgaunt]
+- hosting update [ewag]
+- site design and templates update [hannahs]
+
+### Action Items for next week
+- Test things out plz [all]
+- finish open sourcing launchcal [addyo]
+- s/wsk/mdl/ [addyo]
+- get official buy-in on name (in writing) from UX lead [addyo]
+
+### Focus areas:
+Sergio: Grids
+Surma: Templates
+Addy, Brian, Mike, Jason: polish, bug fixes, Greenhouse, site.
+
+## April 2, 2015
+- release target update [addyo]
+- P0 issues review [addyo]
+  - https://github.com/google/material-design-lite/milestones/Release%20RC1 
+- naming update [marccohen]
+  - conditional approval pending MD marketing buy-in
+  - working w/ RomanN to finalize
+- key prios for next 2 weeks [addyo]
+  - responsive grid/breakpoints [gomes]
+  - templates [surma/hannah] - see Hannah’s mocks shared via mailing list
+  - mocks for Greenhouse [surma]
+- GH using angular, how to reconcile MDL w/ angular?
+- UX bugs from Hannah’s review, good x-ref bugs w/ latest build [hannah]
+- gomes: layout tests broken, try to fix next week
+- docs update [dgash]
+  - Dave’s initial docs PR landed
+- outreach update [mattgaunt]
+  - spoke w/ PeteL & PaulK
+  - edited getting started guide
+  - two sandbox talks: WSK + MDL
+  - work w/ Ewa on how to integrate w/ WF
+  - waiting for budget approval for contractor to do WF designs (PaulK)
+  - Matt to work publicizing/promoting plan
+- theming ui update [sgomes]
+  - done, should work X-browser
+  - have a few additional features to consider
+- hosting update [ewag]
+  - static site (swing), not sure where hosted (likely GH pages or WF)
+  - initial implementation changes work flow somewhat
+  - minor bug w/ refs to images
+- testing update [surma]
+  - tests mods to make due to API changes
+- site design and templates update [hannah]
+  - two sets of mocks: templates & site
+  - doing as many templates as possible over next few days
+
+### Action Items for next week
+- project plan [marccohen]
+- Marc to push through MDL name w/ Roman
+- Addy to share ewag’s PR w/ mailing list, make sure team is comfortable w/ work flow change
+- simpler comp page redesign [hannah]
+
+## March 26, 2015
+- P0 issues review [addyo]
+https://github.com/google/material-design-lite/milestones/Release%20RC1 
+- release target
+ideally an RC for internal use in mid-April (web tempates, user guides, site in decent shape w/ demos, snippets, and downloadable assets)
+- external release in late April
+- naming update [marccohen]
+- docs update [dgash]
+- theming ui update [sgomes]
+Done! :)
+- hosting update [ewag]
+- testing update [surma]
+- Addy: Hannah coming back to spending 80% on MDL, will focus on generating mocks, new icon/logo for project and updated site theme for Ewa’s work
+- demos
+dockerized deployment [crhyme]
+
+### Action Items for next week
+- Marc to get a room :)
+- Marc to bring some sort of project plan
+- Ewa to present the hosting plan
+
+## March 19, 2015
+- regular (weekly) meeting to make sure we hit launch goals
+- bi-weekly thurs AM meeting cancelled
+- High-level walkthrough of the release plan [Addy]
+- A Jekyll scaffold would let us start integrating docs + demos. Is this something we agree is useful? Anyone interested in taking this on? [Ewa]
+- Update on testing from Surma
+- Demo of the new theme builder prototype from Sergio
+- Update on codebase/issues health from Addy
+
+### Action Items for next week
+- marc to add surma to wsk-eng [DONE]
+- Marc: make sure every item has an owner, resolve question marks [mostly DONE]
+- Ewa: plan for hosting/site by next meeting [DONE]
+- Addy to triage & assign P0 issues [DONE]
