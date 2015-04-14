@@ -4,7 +4,7 @@ The following are a list of WIP Material Design Lite demo pages:
 
 * [Android.com](http://google.github.io/material-lite-samples/android-dot-com/) Material Design Lite demo
 * [Theme customiser prototype](http://google.github.io/material-design-lite/customizer/customizer.html)
-* [Visual tests](http://google.github.io/material-design-lite/test/visual/) for components
+* [Visual previews](http://google.github.io/material-design-lite/test/visual/) for components
 
 ## Google-internal, auth required
 
