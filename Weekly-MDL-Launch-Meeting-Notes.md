@@ -1,3 +1,44 @@
+## April 23, 2015
+- current status
+  - grid mostly done
+  - most templates rewritten to use grid (5 from Hannah’s mocks, 1 of our own design)
+  - surma worked on first page of microsite
+  - sergio/addy working on big backlog (lots of bugs coming from Jonathan as he builds out  new site using MDL)
+  - refreshed docs from Dave
+- key prios for next 2 weeks [addyo]
+  - finish grid
+  - finish templates
+  - bug backlog
+  - microsite + docs
+  - keep testing/find problems
+- typography and global styles [sergio]
+resets
+  - margin, padding
+  - mdl-typography
+- site design and templates update [hannahs, addy]
+  - finished first round of mocks for microsite, tweaking more
+  - microsite work can follow current mocks
+  - new text-based template coming
+- hosting update [surma]
+  - using Ewa’s infrastructure, making pages look like Hannah’s mocks
+  - should add a deployment task to gulp.js file
+- docs update [dgash]
+  - updated menu comp (changed from drop-down menu)
+  - wrote progress comp doc, delivered to master
+  - two items above address four GH issues
+- outreach update [mattgaunt]
+  - WSK & MDL Slide deck (Need a mental refresh on both)
+  - Will send round for review
+  - how to pitch MDL?
+  - Addy: we should have a placeholder page to let people know MDL is coming soon
+- naming update [marccohen]
+  - hopefully closing in on approval today/tomorrow=
+- other items
+  - Are external contributors happy with level of access to docs? need more? (no concerns raised)
+- new action items
+  - update project plan to reflect new timeline [marccohen]
+  - update your items [all]
+
 ## April 9, 2015
 - [project plan](https://docs.google.com/spreadsheets/d/1yGcooX7ncPVzG_smSk1EJau3Wseud9I92SnxRLvaJh0/edit#gid=1689713902) [marccohen]
   - please help crowdsource
