@@ -39,6 +39,36 @@ resets
   - update project plan to reflect new timeline [marccohen]
   - update your items [all]
 
+April 16, 2015
+- revised launch plan [addyo]
+  - launch date pushed to post-IO in early June to avoid
+  - confusion over a double launch
+  - WSK mini-launch distracting attention from MDL full launch
+- current status
+  - P0 issues review [addyo]
+  - https://github.com/google/material-design-lite/milestones/Release%20RC1
+  - considering a triage/bug bash later
+- key prios for next 2 weeks [addyo]
+  - Templates: grid, TechStop-like template, product template, responsiveness
+  - Grid: continue prototyping, aim to ship an alpha we can use. Collab with UX/Polymer? Try to get a review session in soon (Monday/Tuesday)
+  - Setup triage date for P0 bugs
+  - I/O: maybe draft some slides. probably a good idea.
+- Demos
+  - Grid demo [sgomes]
+  - Templates [surma]
+- site design and templates update [hannahs]
+  - Let’s get all feedback to Hannah before Tuesday
+  - Aim to have final mocks by end of next week
+- hosting update [ewag]
+  - We have deploy task now!
+- outreach update [mattgaunt]
+- MDL at I/O. Announcement.
+- naming update [marccohen]
+- Also available now https://sites.google.com/a/google.com/wsk/mdl 
+- new action items
+  - update project plan to reflect new timeline [marccohen]
+  - update your items [all]
+
 ## April 9, 2015
 - [project plan](https://docs.google.com/spreadsheets/d/1yGcooX7ncPVzG_smSk1EJau3Wseud9I92SnxRLvaJh0/edit#gid=1689713902) [marccohen]
   - please help crowdsource
