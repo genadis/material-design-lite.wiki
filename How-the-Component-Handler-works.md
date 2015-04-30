@@ -1,5 +1,3 @@
-# How the Component Handler works
-
 The component handler is a powerful object that makes sure the javascript runs on your page against the elements it is supposed to. Here is a quick run-down of its execution (to be expanded later to be more official and stuff.)
 
 1. The component handler itself is created with an empty registry.
