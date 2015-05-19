@@ -4,7 +4,7 @@ Material Design doesn't cover every component that developers need. Here is some
 
 ## Pagination
 
-Pagination is a staple for applications with an abundance of data. It however is not specified by Material Design. Within some applications plain circles are used for each page. With MDL you can use this quick work-around to get pagination.
+Pagination is a staple for applications with an abundance of data. It however is not specified by Material Design. Within some applications plain circles are used for each page. If you want to display page numbers or icons for the buttons, you can use this quick work-around to get pagination.
 
 ### Setup
 
