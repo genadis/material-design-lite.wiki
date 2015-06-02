@@ -16,6 +16,7 @@ First, installing gulp globally to provide easy access when building your custom
     <figcaption>Command to install gulp globally.</figcaption>
 </figure>
 
+
 After gulp is installed you should install the dependencies that MDL requires.
 This is done by executing `npm install` from the root folder of the project.
 After the requirements are installed you are ready to begin your own build!
