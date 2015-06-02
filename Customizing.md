@@ -11,11 +11,7 @@ It is strongly recommended to use [Node Version Manager](https://github.com/crea
 Once you have NodeJS installed the `npm` command will be available in your command line.
 First, installing gulp globally to provide easy access when building your customized file.
 
-<figure>
-    <code>npm install -g gulp</code>
-    <figcaption>Command to install gulp globally.</figcaption>
-</figure>
-
+<code>npm install -g gulp</code>
 
 After gulp is installed you should install the dependencies that MDL requires.
 This is done by executing `npm install` from the root folder of the project.
