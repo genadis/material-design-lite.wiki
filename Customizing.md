@@ -21,3 +21,5 @@ After the requirements are installed you are ready to begin your own build!
 
 Customizing MDL is done through modifying the `material-design-lite.scss` file in the src folder.
 This is where each component’s style is imported to create the base styles.
+
+Inside of the primary Sass file, you can define variables that exist in `_variables.scss` with the `!default` option to override default options and measurements. You may also define your own targets and extend existing ones.
