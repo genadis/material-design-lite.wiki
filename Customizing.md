@@ -27,5 +27,5 @@ Inside of the primary Sass file, you can define variables that exist in `_variab
 ## Going further
 
 * Customizing specific components - Coming soon
-* Creating custom components
-* Integrating in your workflow
+* [Creating custom components](https://github.com/google/material-design-lite/wiki/Making-your-first-JS-component)
+* Integrating in your workflow - Coming soon
