@@ -26,7 +26,7 @@ Inside of the primary Sass file, you can define variables that exist in `_variab
 
 ## Styling your own rules
 
-You can create your own rules for styling elements. To continue to get MDL styles simply `@extend` the rules you want.
+You can create your own rules for styling elements. To continue to get MDL styles simply `@extend` the rules you want. This will allow you to apply a few custom classes and receive the same display as using multiple MDL classes plus your own for any custom rules.
 
 ```scss
 // Custom variables
