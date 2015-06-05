@@ -45,6 +45,4 @@ You can create your own rules for styling elements. To continue to get MDL style
 
 ## Going further
 
-* Customizing specific components - Coming soon
-* [Creating custom components](https://github.com/google/material-design-lite/wiki/Making-your-first-JS-component)
-* Integrating in your workflow - Coming soon
+You now should understand the basics of customizing your Material Design Lite build. To continue customizing sites to include [your own components](https://github.com/google/material-design-lite/wiki/Making-your-first-JS-component), customize existing components for the entire site, and improve your workflow.
