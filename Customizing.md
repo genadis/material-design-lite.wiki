@@ -41,6 +41,8 @@ You can create your own rules for styling elements. To continue to get MDL style
 }
 ```
 
+> Note: Keep an eye on the number of rules in your output. IE9 has a bug that restricts the number of rules you can have to 9000 per-file. More information can be found at [htmlr](http://htmlr.tumblr.com/post/100550871110/the-danger-of-sass-extend-and-selector-limits).
+
 ## Going further
 
 * Customizing specific components - Coming soon
