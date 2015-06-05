@@ -24,6 +24,23 @@ This is where each component’s style is imported to create the base styles.
 
 Inside of the primary Sass file, you can define variables that exist in `_variables.scss` with the `!default` option to override default options and measurements. You may also define your own targets and extend existing ones. Remember to define variables **before** the import of the default variables.
 
+## Styling your own rules
+
+You can create your own rules for styling elements. To continue to get MDL styles simply `@extend` the rules you want.
+
+```scss
+// Custom variables
+// MDL imports
+
+// Create your own button class while styling to your needs.
+.add-to-cart-button {
+  @extend .mdl-button;
+  @extend .mdl-button--colored;
+  @extend .mdl-button--raised;
+  width: 100%;
+}
+```
+
 ## Going further
 
 * Customizing specific components - Coming soon
