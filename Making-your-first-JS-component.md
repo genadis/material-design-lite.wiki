@@ -13,7 +13,8 @@ Next, create the init method on your object's prototype.
 ```js
 Dropdown.prototype.init = function() {
     "use strict";
-    this.element_.addEventListener('click', this.clickHandler.bind(this));
+    this.boundClickHandler = this.clickHandler.bind(this);
+    this.element_.addEventListener('click', this.boundClickHandler);
 };
 ```
 
@@ -38,6 +39,15 @@ Now go add `CssClasses_` to the prototype. This will be a standard object to gra
 ```js
 Dropdown.prototype.CssClasses_ = {
     DROPDOWN_IS_ACTIVE: 'dropdown-is-active'
+};
+```
+
+Since this component adds an event listener to the element the `mdlDowngrade_` method should be implemented to clean up the component if it needs to be removed.
+
+```js
+Dropdown.prototype.mdlDowngrade_ = function() {
+  'use strict';
+  this.element_.removeEventListener('click', this.boundClickHandler);
 };
 ```
 
