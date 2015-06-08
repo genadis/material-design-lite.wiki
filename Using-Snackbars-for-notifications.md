@@ -1,3 +1,5 @@
+> Note: This wiki page exists to go with a component that is still in active development. The material provided may not be accurate for the final production component.
+
 Snackbars are the primary way to provide information on an interaction to a user. No JavaScript is provided to help with this, since how you trigger this will be unique to your site. When an action has finished, you should create the element structure and inject it into the DOM. Then, set it to be removed after a generous amount of time.
 
 ```javascript
