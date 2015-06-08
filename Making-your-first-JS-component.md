@@ -57,7 +57,7 @@ Finally, just register the component with the componentHandler provided by MDL.
 componentHandler.register({
     constructor: Dropdown,
     classAsString: 'Dropdown',
-    cssClass: 'mdl-js-dropdown'
+    cssClass: 'js-dropdown'
 });
 ```
 
@@ -65,7 +65,7 @@ All done. Now the following markup will automatically be turned into a dropdown 
 
 ```html
 <nav class="mdl-navigation">
-    <a class="mdl-navigation__link mdl-js-dropdown">Header Item</a>
+    <a class="mdl-navigation__link js-dropdown">Header Item</a>
     <div class="mdl-navigation__dropdown">
         <a class="mdl-navigation__link" href="#">That thing you wanted</a>
         <a class="mdl-navigation__link" href="#">Another thing</a>
