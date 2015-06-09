@@ -35,3 +35,7 @@ The `Future` label is for any issue that should be worked on, but for any reason
 ### Research
 
 The `Research` label applies when an issue needs research beyond simple MD Alignment to detail what is incorrect.
+
+### Tooling
+
+The `Tooling` label is used when an issues action needs to be handled by modifying the tooling files. These are, `gulpfile.js`, `bower.json`, `package.json`, `.jscsrc`, `.jshintrc`, `.editorconfig`, `.gitignore`, and `.gitattributes`.
