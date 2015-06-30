@@ -22,3 +22,8 @@ MDL can be used for whatever you wish. So long as it operates using web technolo
 
 MDL will degrade to a no-JavaScript experience on IE9. If components require JS to function, such as Layout, these will need to be planned for in development. IE10+ and evergreen browsers are fully supported.
 
+## How does it relate to Web Starter Kit.
+
+> Just an initial attempt at explaining the relationship. Needs review, possibly explaining how WSK is going once MDL is out.
+
+MDL is an evolutionary step from the styleguide provided in Web Starter Kit. The more WSK was used, it became clearer that many developers simply wanted Material Design in their sites. The WSK Styleguide also did not align to Material Design fully, it was simply based on the idea. From the WSK project, MDL was born to try and fill this need for developers. In the process making the implementation as direct as possible to the specification.
