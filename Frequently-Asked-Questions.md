@@ -1,15 +1,24 @@
-## How does it compare to X framework?
+## How does MDL compare to Bootstrap?
 
-MDL provides developers with a simple way to use Material Design in their web sites and applications. Instead of focusing on a checkbox list of features that other frameworks have, we provide efficient styles to give you Material Design. That is our focus, not feature-matching other projects.
+Material Design can replace many parts of Bootstrap. However, it does not intend to feature-match everything Bootstrap offers. Instead MDL intends to implement the components specified by the Material Design specification. This allows it to provide the most comprehensive and accurate solution available.
 
-## How does MDL compare to existing Material CSS implementations?
+## How does it compare to existing Material CSS implementations?
 
 <small>Materialize, Material Bootstrap, etc</small>
 
 Material Design Lite is built to be the most minimal implementation of Material Design around. Each component provided undergoes evaluation with every modification against the specification. This ensures that no change is made that deters from Material Design.
 
-## Is MDL a replacement for Polymer `paper-*` elements?
+## Is it a replacement for Polymer `paper-*` elements?
 
 > Someone more knowledgeable with Polymer, please review this content!
 
 MDL can be used alongside the Polymer element counterparts. Polymer uses the power of Web Components to encapsulate the designs used for those components. MDL does not affect the styling within custom components.
+
+## Should it be used for web sites or applications?
+
+MDL can be used for whatever you wish. So long as it operates using web technology, MDL has the ability to function.
+
+## How does it gracefully degrade?
+
+MDL will degrade to a no-JavaScript experience on IE9. If components require JS to function, such as Layout, these will need to be planned for in development. IE10+ and evergreen browsers are fully supported.
+
