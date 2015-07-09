@@ -12,7 +12,7 @@
 * http://www.webdesignerdepot.com/2015/07/google-unveils-material-design-lite/
 
 ### Non-english
-* http://www.b9.com.br/59213/design/google-lanca-ferramenta-para-criar-websites-em-material-design/
-* http://www.heise.de/developer/meldung/Webentwicklung-Google-stellt-Material-Design-Lite-vor-2739105.html
-* http://www.generation-nt.com/material-design-lite-google-web-actualite-1916940.html
-* http://www.android-user.de/material-design-lite-googles-designsprache-in-webseiten-einbauen/
+* http://www.b9.com.br/59213/design/google-lanca-ferramenta-para-criar-websites-em-material-design/ (PT)
+* http://www.heise.de/developer/meldung/Webentwicklung-Google-stellt-Material-Design-Lite-vor-2739105.html (DE)
+* http://www.generation-nt.com/material-design-lite-google-web-actualite-1916940.html (FR)
+* http://www.android-user.de/material-design-lite-googles-designsprache-in-webseiten-einbauen/ (DE)
