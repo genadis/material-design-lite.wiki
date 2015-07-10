@@ -1,6 +1,9 @@
 The following is a list of companies and projects using Material Design Lite in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Material Design Lite.
 
-When adding new sites, please include a link, description and screenshot of the site.
+To request a site be added, please file a [new issue](https://github.com/Google/material-design-lite/issues/new?title=Site%20Showcase%20Request&body=Please%20include:%0A*%20Description%0A*%20Primary%20Link%0A*%20Screenshot). The issue should include:
+* Link
+* Description of site
+* Suggested Screenshot
 
 ## Google Services
 
