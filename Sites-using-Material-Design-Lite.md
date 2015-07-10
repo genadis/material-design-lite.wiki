@@ -5,13 +5,17 @@ When adding new sites, please include a link, description and screenshot of the 
 ## Google Services
 
 Link: https://developers.google.com/mobile/add
+
 Description: A platform for enabling Google Services for Android and iOS applications
+
 Screenshot: 
 ![](http://www.getmdl.io/assets/google-services.png)
 
 ## Google RichMediaGallery
 
 Link: http://www.richmediagallery.com/
+
 Description: An intuitive guide to Google's creative solutions, to help you identify the best tools and ad formats for your campaign
+
 Screenshot: 
 ![](http://www.getmdl.io/assets/rich-media-gallery.png)
