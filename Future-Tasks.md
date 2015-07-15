@@ -1,1 +1,0 @@
-* Look into print styles for components
