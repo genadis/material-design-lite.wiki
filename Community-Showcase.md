@@ -19,12 +19,13 @@ Homepage (desktop)
 App page (desktop)
 ![](https://cloud.githubusercontent.com/assets/4040872/8846628/0d652248-3129-11e5-8b8f-b31a2def80bc.png)
 
-# MDLHut
+# (Scream) Wordpress theme with MDL
 
-An MDL tutorial site. Powered By WP on the back end and MDL on the front end.
-Link: mdlhut.com
+A WordPress theme with Material Design Lite using styles from the blog template.
 
-![](http://i.imgur.com/yciiOL7.png)
+Link: https://github.com/simodorg/WP-I-Scream-Theme
+
+![](http://i.imgur.com/9anIaqa.jpeg)
 
 # MDL Wordpress theme
 
@@ -35,6 +36,14 @@ Link: mdlwp.com
 ![](http://i.imgur.com/2o1Ykwa.png)
 ![](http://i.imgur.com/DaS0v73.jpeg)
 
+# MDLHut
+
+An MDL tutorial site. Powered By WP on the back end and MDL on the front end.
+Link: mdlhut.com
+
+![](http://i.imgur.com/yciiOL7.png)
+
+
 # MDL Jekyll theme
 
 A Jekyll theme based in Google Material Design Lite library
@@ -43,11 +52,3 @@ Link: http://www.gdgmanagua.org/jekyll-mdl/
 Repo: https://github.com/gdg-managua/jekyll-mdl
 
 ![](http://i.imgur.com/nEMUWUF.jpeg)
-
-# Another Wordpress theme with MDL
-
-A WordPress theme with Material Design Lite using styles from the blog template.
-
-Link: https://github.com/simodorg/WP-I-Scream-Theme
-
-![](http://i.imgur.com/9anIaqa.jpeg)
