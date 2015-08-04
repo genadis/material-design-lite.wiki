@@ -1,6 +1,6 @@
 Examples of what the awesome Material Design community have been building using MDL.
 
-# AddDictive
+# AppDictive
 
 The website of Android app developers Appdictive. Simple showcase, about and blog site made with MDL and Jekyll.
 Link: http://appdictive.dk/
@@ -8,3 +8,20 @@ Link: http://appdictive.dk/
 ![](http://i.imgur.com/5TvvhSB.png)
 ![](http://i.imgur.com/WDYIujk.jpeg)
 
+# Fossdroid
+
+Fossdroid.com's aim is to promote free and open source software on the Android platform thanks to F-Droid project.
+Link: https://fossdroid.com
+
+Homepage (desktop)
+![](https://cloud.githubusercontent.com/assets/4040872/8846624/0a32fd7a-3129-11e5-9913-dc1240f97b10.png)
+
+App page (desktop)
+![](https://cloud.githubusercontent.com/assets/4040872/8846628/0d652248-3129-11e5-8b8f-b31a2def80bc.png)
+
+# MDLHut
+
+An MDL tutorial site. Powered By WP on the back end and MDL on the front end.
+Link: mdlhut.com
+
+![](http://i.imgur.com/yciiOL7.png)
