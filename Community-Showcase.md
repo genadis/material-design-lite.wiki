@@ -43,3 +43,11 @@ Link: http://www.gdgmanagua.org/jekyll-mdl/
 Repo: https://github.com/gdg-managua/jekyll-mdl
 
 ![](http://i.imgur.com/nEMUWUF.jpeg)
+
+# Another Wordpress theme with MDL
+
+A WordPress theme with Material Design Lite using styles from the blog template.
+
+Link: https://github.com/simodorg/WP-I-Scream-Theme
+
+![](http://i.imgur.com/9anIaqa.jpeg)
