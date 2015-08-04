@@ -25,3 +25,12 @@ An MDL tutorial site. Powered By WP on the back end and MDL on the front end.
 Link: mdlhut.com
 
 ![](http://i.imgur.com/yciiOL7.png)
+
+# MDL Wordpress theme
+
+The purpose of MDLWP, is to act as a small and handy WordPress theme that contains Material Design Lite and other awesome build tools.
+
+Link: mdlwp.com
+
+![](http://i.imgur.com/2o1Ykwa.png)
+![](http://i.imgur.com/DaS0v73.jpeg)
