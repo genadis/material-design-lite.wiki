@@ -6,7 +6,7 @@ The website of Android app developers Appdictive. Simple showcase, about and blo
 Link: http://appdictive.dk/
 
 ![](http://i.imgur.com/5TvvhSB.png)
-![](http://i.imgur.com/WDYIujk.jpeg)
+![](http://i.imgur.com/tAkPLhg.jpg)
 
 # Fossdroid
 
