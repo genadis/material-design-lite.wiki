@@ -1,4 +1,4 @@
-Examples of what the awesome Material Design community have been building using MDL.
+Examples of what the awesome Material Design community have been building using MDL. To request your site be added, please file a [new issue](https://github.com/Google/material-design-lite/issues/new?title=Site%20Showcase%20Request&body=Please%20include:%0A*%20Description%0A*%20Primary%20Link%0A*%20Screenshot) on our GitHub issue tracker. The issue should include a link, a description of the site and a suggested screenshot.
 
 # AppDictive
 
