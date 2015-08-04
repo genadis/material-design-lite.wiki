@@ -34,3 +34,12 @@ Link: mdlwp.com
 
 ![](http://i.imgur.com/2o1Ykwa.png)
 ![](http://i.imgur.com/DaS0v73.jpeg)
+
+# MDL Jekyll theme
+
+A Jekyll theme based in Google Material Design Lite library
+
+Link: http://www.gdgmanagua.org/jekyll-mdl/
+Repo: https://github.com/gdg-managua/jekyll-mdl
+
+![](http://i.imgur.com/nEMUWUF.jpeg)
